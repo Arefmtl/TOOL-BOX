@@ -1,6 +1,14 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner.svg"><img src=".github/banner.svg" alt="Banner" width="100%"></picture>\n\n# TOOL-BOX Repository
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner.svg"><img src=".github/banner.svg" alt="Banner" width="100%"></picture>
 
-A comprehensive machine learning and data science toolbox with **8 specialized modular tools**, API server, web interface, and example projects.
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.0%2B-orange?logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-REST-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Version](https://img.shields.io/badge/Version-3.0.0-green)](./Tool_box/__init__.py)
+
+![ML pipeline illustration](assets/toolbox-pipeline.webp)
+*Illustration of the ML pipeline: load → clean → train → evaluate → tune.*\n\n# TOOL-BOX Repository
+
+A comprehensive machine learning and data science toolbox with **9 specialized modular tools**, API server, web interface, and example projects.
 
 ## 📁 Repository Structure
 
@@ -9,11 +17,11 @@ TOOL-BOX/
 ├── Tool_box/                         # Modular ML tools package
 │   ├── __init__.py                   # Package initialization
 │   ├── data_processing_tool.py       # Data cleaning & preprocessing
-│   ├── classification_tool.py        # 15 classification algorithms
+│   ├── classification_tool.py        # 17+ classification algorithms
 │   ├── regression_tool.py            # 16 regression algorithms
 │   ├── model_evaluation_tool.py      # Model evaluation & comparison
-│   ├── cross_validation_tool.py      # 6 cross-validation techniques
-│   ├── clustering_tool.py            # 9 clustering algorithms
+│   ├── cross_validation_tool.py      # 8 cross-validation methods
+│   ├── clustering_tool.py            # 14+ clustering algorithms
 │   ├── optimizer.py                  # Hyperparameter optimization
 │   ├── feature_selector.py           # Feature selection methods
 │   ├── model_interpreter.py          # Model interpretation tools
@@ -36,16 +44,16 @@ TOOL-BOX/
 
 ### Core ML Tools
 - **Data Processing Tool**: Comprehensive data cleaning, preprocessing, and EDA
-- **Classification Tool**: 15 algorithms (Logistic, RF, SVM, GB, KNN, NB, Decision Tree, AdaBoost, Extra Trees, MLP, XGBoost, LightGBM, CatBoost, QDA, Ridge)
+- **Classification Tool**: 17+ algorithms (Logistic, RF, SVM, GB, KNN, NB, Decision Tree, AdaBoost, Extra Trees, MLP, XGBoost, LightGBM, CatBoost, QDA, Ridge, …)
 - **Regression Tool**: 16 algorithms (Linear, Ridge, Lasso, ElasticNet, Huber, RF, SVR, GB, HistGradientBoosting, KNN, Decision Tree, Extra Trees, MLP, XGBoost, LightGBM, CatBoost)
-- **Model Evaluation Tool**: Comprehensive evaluation metrics and visualization
+- **Model Evaluation Tool**: 25+ metrics, 15+ visualizations, HTML reports
 
 ### Advanced ML Tools
-- **Cross Validation Tool**: 6 techniques (K-Fold, Stratified, Time Series, Repeated, Leave-One-Out, Shuffle Split)
-- **Clustering Tool**: 9 algorithms (K-Means, Mini-Batch K-Means, DBSCAN, HDBSCAN, Hierarchical, Spectral, BIRCH, OPTICS, Gaussian Mixture)
-- **Optimizer**: Hyperparameter optimization with grid and random search
-- **Feature Selector**: Feature selection methods
-- **Model Interpreter**: Model interpretation and explainability
+- **Cross Validation Tool**: 8 methods (K-Fold, Stratified, Time Series, Repeated, Leave-One-Out, Shuffle Split, Nested CV, …)
+- **Clustering Tool**: 14+ algorithms (K-Means, Mini-Batch K-Means, DBSCAN, HDBSCAN, Hierarchical, Spectral, BIRCH, OPTICS, Gaussian Mixture, …)
+- **Optimizer**: Hyperparameter optimization — Grid, Random, Optuna, Hyperopt, scikit-optimize
+- **Feature Selector**: Feature selection — importance, SHAP, RFE, auto selection
+- **Model Interpreter**: Model interpretation — SHAP, LIME, PDP
 
 ### API & Interface
 - **API Server**: FastAPI REST endpoints for ML pipeline
@@ -70,7 +78,7 @@ from Tool_box import (
     ClassificationTool,      # Multiple classification models
     ModelEvaluationTool,     # Evaluation & comparison
     CrossValidationTool,     # Advanced validation
-    HyperparameterTuningTool # Optimization
+    Optimizer              # Optimization
 )
 
 # Data processing
@@ -95,7 +103,7 @@ python Diabet.py
 
 ## 📋 Requirements
 
-- Python 3.7+
+- Python 3.9+
 - pandas
 - numpy
 - scikit-learn
@@ -153,7 +161,7 @@ This toolbox is provided as-is for educational and research purposes.
 
 # ریپازتوری TOOL-BOX
 
-یک جعبه ابزار جامع یادگیری ماشین و علوم داده با **8 ابزار تخصصی ماژولار**، سرور API، رابط کاربری وب و پروژه‌های نمونه.
+یک جعبه ابزار جامع یادگیری ماشین و علوم داده با **9 ابزار تخصصی ماژولار**، سرور API، رابط کاربری وب و پروژه‌های نمونه.
 
 ## 📁 ساختار ریپازتوری
 
@@ -162,11 +170,11 @@ TOOL-BOX/
 ├── Tool_box/                         # بسته ابزارهای ماژولار ML
 │   ├── __init__.py                   # مقداردهی اولیه بسته
 │   ├── data_processing_tool.py       # پاکسازی و پیش‌پردازش داده
-│   ├── classification_tool.py        # 15 الگوریتم دسته‌بندی
+│   ├── classification_tool.py        # 17+ الگوریتم دسته‌بندی
 │   ├── regression_tool.py            # 16 الگوریتم رگرسیون
 │   ├── model_evaluation_tool.py      # ارزیابی و مقایسه مدل‌ها
-│   ├── cross_validation_tool.py      # 6 تکنیک اعتبارسنجی متقابل
-│   ├── clustering_tool.py            # 9 الگوریتم خوشه‌بندی
+│   ├── cross_validation_tool.py      # 8 تکنیک اعتبارسنجی متقابل
+│   ├── clustering_tool.py            # 14+ الگوریتم خوشه‌بندی
 │   ├── optimizer.py                  # بهینه‌سازی ابرپارامترها
 │   ├── feature_selector.py           # روش‌های انتخاب ویژگی
 │   ├── model_interpreter.py          # ابزارهای تفسیر مدل
@@ -189,16 +197,16 @@ TOOL-BOX/
 
 ### ابزارهای اصلی ML
 - **ابزار پردازش داده**: پاکسازی جامع، پیش‌پردازش و تحلیل اکتشافی داده
-- **ابزار دسته‌بندی**: 15 الگوریتم (لجستیک، RF، SVM، GB، KNN، NB، درخت تصمیم، AdaBoost، Extra Trees، MLP، XGBoost، LightGBM، CatBoost، QDA، Ridge)
+- **ابزار دسته‌بندی**: 17+ الگوریتم (لجستیک، RF، SVM، GB، KNN، NB، درخت تصمیم، AdaBoost، Extra Trees، MLP، XGBoost، LightGBM، CatBoost، QDA، Ridge، …)
 - **ابزار رگرسیون**: 16 الگوریتم (خطی، Ridge، Lasso، ElasticNet، Huber، RF، SVR، GB، HistGradientBoosting، KNN، درخت تصمیم، Extra Trees، MLP، XGBoost، LightGBM، CatBoost)
-- **ابزار ارزیابی مدل**: معیارهای جامع ارزیابی و نمایش گرافیکی
+- **ابزار ارزیابی مدل**: بیش از ۲۵ معیار، بیش از ۱۵ نمودار، گزارش HTML
 
 ### ابزارهای پیشرفته ML
-- **ابزار اعتبارسنجی متقابل**: 6 تکنیک (K-Fold، Stratified، Time Series، Repeated، Leave-One-Out، Shuffle Split)
-- **ابزار خوشه‌بندی**: 9 الگوریتم (K-Means، Mini-Batch K-Means، DBSCAN، HDBSCAN، Hierarchical، Spectral، BIRCH، OPTICS، Gaussian Mixture)
-- **اپتیمایزر**: بهینه‌سازی ابرپارامترها با Grid و Random Search
-- **انتخاب‌گر ویژگی**: روش‌های انتخاب ویژگی
-- **تفسیرگر مدل**: تفسیر و توضیح‌پذیری مدل
+- **ابزار اعتبارسنجی متقابل**: 8 تکنیک (K-Fold، Stratified، Time Series، Repeated، Leave-One-Out، Shuffle Split، Nested CV، …)
+- **ابزار خوشه‌بندی**: 14+ الگوریتم (K-Means، Mini-Batch K-Means، DBSCAN، HDBSCAN، Hierarchical، Spectral، BIRCH، OPTICS، Gaussian Mixture، …)
+- **اپتیمایزر**: بهینه‌سازی ابرپارامترها — Grid، Random، Optuna، Hyperopt، scikit-optimize
+- **انتخاب‌گر ویژگی**: انتخاب ویژگی — اهمیت، SHAP، RFE، انتخاب خودکار
+- **تفسیرگر مدل**: تفسیر مدل — SHAP، LIME، PDP
 
 ### API و رابط کاربری
 - **سرور API**: اندپوینت‌های REST با FastAPI
@@ -247,7 +255,7 @@ python Diabet.py
 
 ## 📋 پیش‌نیازها
 
-- Python 3.7+
+- Python 3.9+
 - pandas
 - numpy
 - scikit-learn
@@ -286,7 +294,7 @@ python Diabet.py
 
 # TOOL-BOX Repository
 
-Eine umfassende Toolbox für maschinelles Lernen und Datenwissenschaft mit **8 spezialisierten modularen Tools**, API-Server, Weboberfläche und Beispielprojekten.
+Eine umfassende Toolbox für maschinelles Lernen und Datenwissenschaft mit **9 spezialisierten modularen Tools**, API-Server, Weboberfläche und Beispielprojekten.
 
 ## 📁 Repository-Struktur
 
@@ -295,11 +303,11 @@ TOOL-BOX/
 ├── Tool_box/                         # Modulares ML-Tools-Paket
 │   ├── __init__.py                   # Paket-Initialisierung
 │   ├── data_processing_tool.py       # Datenbereinigung & -vorverarbeitung
-│   ├── classification_tool.py        # 15 Klassifikationsalgorithmen
+│   ├── classification_tool.py        # 17+ Klassifikationsalgorithmen
 │   ├── regression_tool.py            # 16 Regressionsalgorithmen
 │   ├── model_evaluation_tool.py      # Modellbewertung & -vergleich
-│   ├── cross_validation_tool.py      # 6 Kreuzvalidierungstechniken
-│   ├── clustering_tool.py            # 9 Clustering-Algorithmen
+│   ├── cross_validation_tool.py      # 8 Kreuzvalidierungsmethoden
+│   ├── clustering_tool.py            # 14+ Clustering-Algorithmen
 │   ├── optimizer.py                  # Hyperparameter-Optimierung
 │   ├── feature_selector.py           # Feature-Auswahlmethoden
 │   ├── model_interpreter.py          # Modell-Interpretationswerkzeuge
@@ -322,16 +330,16 @@ TOOL-BOX/
 
 ### Kern-ML-Tools
 - **Datenverarbeitungs-Tool**: Umfassende Datenbereinigung, -vorverarbeitung und EDA
-- **Klassifikations-Tool**: 15 Algorithmen (Logistic, RF, SVM, GB, KNN, NB, Decision Tree, AdaBoost, Extra Trees, MLP, XGBoost, LightGBM, CatBoost, QDA, Ridge)
+- **Klassifikations-Tool**: 17+ Algorithmen (Logistic, RF, SVM, GB, KNN, NB, Decision Tree, AdaBoost, Extra Trees, MLP, XGBoost, LightGBM, CatBoost, QDA, Ridge, …)
 - **Regressions-Tool**: 16 Algorithmen (Linear, Ridge, Lasso, ElasticNet, Huber, RF, SVR, GB, HistGradientBoosting, KNN, Decision Tree, Extra Trees, MLP, XGBoost, LightGBM, CatBoost)
-- **Modellbewertungs-Tool**: Umfassende Bewertungsmetriken und Visualisierung
+- **Modellbewertungs-Tool**: 25+ Metriken, 15+ Visualisierungen, HTML-Berichte
 
 ### Erweiterte ML-Tools
-- **Kreuzvalidierungs-Tool**: 6 Techniken (K-Fold, Stratified, Time Series, Repeated, Leave-One-Out, Shuffle Split)
-- **Clustering-Tool**: 9 Algorithmen (K-Means, Mini-Batch K-Means, DBSCAN, HDBSCAN, Hierarchical, Spectral, BIRCH, OPTICS, Gaussian Mixture)
-- **Optimierer**: Hyperparameter-Optimierung mit Grid- und Random Search
-- **Feature-Auswahl**: Feature-Auswahlmethoden
-- **Modell-Interpreter**: Modellinterpretation und -erklärbarkeit
+- **Kreuzvalidierungs-Tool**: 8 Methoden (K-Fold, Stratified, Time Series, Repeated, Leave-One-Out, Shuffle Split, Nested CV, …)
+- **Clustering-Tool**: 14+ Algorithmen (K-Means, Mini-Batch K-Means, DBSCAN, HDBSCAN, Hierarchical, Spectral, BIRCH, OPTICS, Gaussian Mixture, …)
+- **Optimierer**: Hyperparameter-Optimierung — Grid, Random, Optuna, Hyperopt, scikit-optimize
+- **Feature-Auswahl**: Feature-Auswahl — Wichtigkeit, SHAP, RFE, automatische Auswahl
+- **Modell-Interpreter**: Modellinterpretation — SHAP, LIME, PDP
 
 ### API & Oberfläche
 - **API-Server**: REST-Endpunkte mit FastAPI
@@ -380,7 +388,7 @@ python Diabet.py
 
 ## 📋 Anforderungen
 
-- Python 3.7+
+- Python 3.9+
 - pandas
 - numpy
 - scikit-learn
